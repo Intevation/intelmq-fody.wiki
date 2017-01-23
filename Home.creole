@@ -1,0 +1,19 @@
+== Design notes
+=== Contact database
+==== Changes in ripe automatic data
+In order how to design the operations to the contact database,
+it is useful to have a look at the change that we need to
+deal with over time. 
+
+**Hypothesis: About one change per day on Germany.**
+
+Using the methods in https://github.com/Intevation/intelmq/blob/certbund-contact/intelmq/bots/experts/certbund_contact/README-ripe-import.md
+for the example country DE, I've gathered some initial stats about
+relevant changes in the database:
+
+|= download data |= number of entries in asn-DE.txt |= relevenat orgs |= relevant contacts |
+| 2016-12-06 | 2104 | | |
+| 2017-01-23 | 2125 | 1858 | 1798 |
+
+|= start        |= end        |= orgs to be added |= orgs to be deleted |= changed orgs |= total |= total/d |
+| 2016-12-06(?) | 2017-01-23  | 22  | 3   | 16  | 41 |  0.9 |
